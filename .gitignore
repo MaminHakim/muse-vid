@@ -1,0 +1,16 @@
+# Private project assets must not be committed
+projects/*
+!projects/.gitkeep
+assets/
+*.mp4
+*.mov
+*.mxf
+*.wav
+*.aiff
+*.psd
+*.ai
+.env
+.env.*
+.DS_Store
+__pycache__/
+*.pyc

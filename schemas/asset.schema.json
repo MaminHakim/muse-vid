@@ -1,0 +1,17 @@
+{
+ "$schema":"https://json-schema.org/draft/2020-12/schema",
+ "title":"Shotkit Asset","type":"object",
+ "required":["id","type","path","usage","modification","rights_status"],
+ "properties":{
+  "id":{"type":"string","pattern":"^[a-zA-Z0-9][a-zA-Z0-9._-]*$"},
+  "type":{"enum":["logo","brand_guide","product","photo","video","audio","document","font","other"]},
+  "path":{"type":"string"},"description":{"type":"string"},"source":{"type":"string"},"owner":{"type":"string"},
+  "rights_status":{"enum":["cleared","restricted","unknown","not_cleared"]},
+  "license":{"type":"string"},"permitted_use":{"type":"array","items":{"type":"string"}},
+  "usage":{"enum":["reference","overlay","real_footage","product_truth","audio","archive","internal_only"]},
+  "modification":{"enum":["none","controlled","editorial","derived"]},
+  "preserve_identity":{"type":"boolean","default":true},
+  "approval":{"enum":["pending","approved","rejected"],"default":"pending"},
+  "metadata":{"type":"object"}
+ },"additionalProperties":false
+}
